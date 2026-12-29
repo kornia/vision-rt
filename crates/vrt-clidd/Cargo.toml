@@ -1,0 +1,30 @@
+[package]
+name = "vrt-clidd"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+license.workspace = true
+description = "CLIDD keypoints + descriptors for vision-rt: one TensorRT engine from image to top-K features"
+readme = "README.md"
+
+[lib]
+name = "vrt_clidd"
+
+[features]
+default = []
+# Build the engine from a local ONNX through the trtexec subprocess.
+hub = ["dep:vrt-hub", "vrt-hub/hub"]
+# Build it in-process via nvonnxparser instead.
+builder = ["dep:vrt-hub", "vrt-hub/builder"]
+
+[dependencies]
+kornia-image  = { workspace = true }
+kornia-tensor = { workspace = true }
+kornia-imgproc = { workspace = true }
+cudarc      = { workspace = true }
+vrt = { path = "../vrt" }
+vrt-hub = { path = "../vrt-hub", optional = true }
+thiserror   = "2.0"
+
+[dev-dependencies]
+kornia-io = { workspace = true }

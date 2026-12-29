@@ -2824,6 +2824,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "vrt-clidd"
+version = "0.1.0"
+dependencies = [
+ "cudarc",
+ "kornia-image",
+ "kornia-imgproc",
+ "kornia-io",
+ "kornia-tensor",
+ "thiserror 2.0.18",
+ "vrt",
+ "vrt-hub",
+]
+
+[[package]]
 name = "vrt-depth-anything"
 version = "0.1.0"
 dependencies = [

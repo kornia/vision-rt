@@ -4,6 +4,7 @@ members = [
     "crates/vrt",
     "crates/vrt-hub",
     "crates/vrt-xfeat",
+    "crates/vrt-clidd",
     "crates/vrt-raco-aliked",
     "crates/vrt-lightglue",
     "crates/vrt-rfdetr",
